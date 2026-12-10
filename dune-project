@@ -24,8 +24,6 @@
  (depends
   (ocaml
    (>= 4.13))
-  (dune
-   (>= 3.22))
   (alcotest :with-test))
  (tags
   (sha256 windows cng bcrypt)))

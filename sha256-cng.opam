@@ -12,8 +12,8 @@ homepage: "https://github.com/elfyboo/sha256-cng"
 doc: "https://github.com/elfyboo/sha256-cng"
 bug-reports: "https://github.com/elfyboo/sha256-cng/issues"
 depends: [
-  "ocaml" {>= "4.13"}
   "dune" {>= "3.22"}
+  "ocaml" {>= "4.13"}
   "alcotest" {with-test}
   "odoc" {with-doc}
 ]
@@ -33,4 +33,3 @@ build: [
 ]
 dev-repo: "git+https://github.com/elfyboo/sha256-cng.git"
 x-maintenance-intent: ["(latest)"]
-available: [os = "win32"]
