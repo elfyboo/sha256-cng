@@ -23,11 +23,13 @@ let handle_call f arg =
       exit 3
 
 let run_smoke_test () =
-  let expected = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad" in
+  let expected = "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1" in
   try
-    let actual = Sha256_cng.str_exn "abc" in
+    let str = "abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq" in
+    let actual = Sha256_cng.str_exn str in
     if String.equal actual expected then (
       print_endline "smoke test passed";
+      Printf.eprintf "input: %s\nresult: %s\nexpected: %s\n" str actual expected;
       exit 0
     ) else (
       Printf.eprintf "smoke test failed\n  expected: %s\n  got:      %s\n" expected actual;
